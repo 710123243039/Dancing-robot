@@ -1,0 +1,165 @@
+body {
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Robot container */
+.robot {
+    position: relative;
+    width: 150px;
+    margin: auto;
+    animation-play-state: paused;
+}
+
+/* Head */
+.head {
+    width: 100px;
+    height: 80px;
+    background: mistyrose;
+    border-radius: 20px;
+    margin: auto;
+    animation: headMove 0.6s infinite alternate;
+
+}
+
+/* Eyes */
+.eye {
+    width: 10px;
+    height: 10px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+}
+
+.eye.left { left: 20px; }
+.eye.right { right: 20px; }
+
+/* Body */
+.body {
+    width: 90px;
+    height: 130px;
+    background: red;
+    margin: 10px auto;
+    border-radius: 10px;
+    position:relative;
+    animation: bodyMove 1s infinite alternate;
+}
+
+/* Arms */
+.arm {
+    width: 20px;
+    height: 70px;
+    background: mistyrose;
+    position: absolute;
+    top: 110px;
+    transform-origin: top;
+}
+
+.arm.left {
+    left: 0;
+    animation: leftArm 0.5s infinite alternate;
+}
+
+.arm.right {
+    right: 0;
+    animation: rightArm 0.5s infinite alternate;
+}
+
+/* Legs */
+.leg {
+    width: 20px;
+    height: 70px;
+    background:yellow;
+    position: absolute;
+    top: 220px;
+    transform-origin: top;
+}
+
+.leg.left {
+    left: 25px;
+    animation: leftLeg 0.5s infinite alternate;
+}
+
+.leg.right {
+    right: 25px;
+    animation: rightLeg 0.5s infinite alternate;
+}
+
+/* Animations */
+@keyframes headMove {
+    from { transform: rotate(-10deg); }
+    to { transform: rotate(10deg); }
+}
+
+@keyframes bodyMove {
+    from { transform: translateY(0px); }
+    to { transform: translateY(10px); }
+}
+
+@keyframes leftArm {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(60deg); }
+}
+
+@keyframes rightArm {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(-60deg); }
+}
+
+@keyframes leftLeg {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(30deg); }
+}
+
+@keyframes rightLeg {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(-30deg); }
+}
+/* Move button below robot */
+.controls {
+    margin-top: 80px;   /* space below robot */
+}
+
+/* Stylish rounded button */
+button {
+    padding: 12px 30px;
+    margin: 8px;
+    border: none;
+    background: linear-gradient(45deg, #00ccff, #0066ff);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;   /* more rounded rectangle */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #0099cc, #0033cc);
+}
+
+/* Click effect */
+button:active {
+    transform: scale(0.95);
+}
+body {
+    margin: 0;
+    height: 100vh;
+
+    background-image: url("wp12841258-shinchan-house-wallpapers.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
